@@ -1,0 +1,43 @@
+// Shopping Cart
+let cart = 0;
+
+let buttons = document.querySelectorAll(".add-btn");
+
+buttons.forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        cart++;
+
+        document.getElementById("cart-count").innerText = cart;
+
+        alert("Product added to cart!");
+
+    });
+
+});
+
+
+// Search Products
+let search = document.getElementById("search");
+
+search.addEventListener("input", function() {
+
+    let value = search.value.toLowerCase();
+
+    let products = document.querySelectorAll(".product");
+
+    products.forEach(function(product) {
+
+        let name = product.dataset.name.toLowerCase();
+
+        if(name.includes(value)) {
+            product.style.display = "block";
+        }
+        else {
+            product.style.display = "none";
+        }
+
+    });
+
+});
