@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBAN | Clothing Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">URBAN.</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="cart">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>DEFINE YOUR STYLE.</h1>
+            <p>Discover the latest fashion collection.</p>
+            <a href="#products" class="btn">SHOP NOW</a>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2>OUR COLLECTION</h2>
+
+        <input type="text" id="search"
+        placeholder="Search products...">
+
+        <div class="product-container">
+
+            <div class="product" data-name="Black T-Shirt">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="Black T-Shirt">
+                <h3>Black T-Shirt</h3>
+                <p>Rs. 1,500</p>
+                <button class="add-btn">Add To Cart</button>
+            </div>
+
+            <div class="product" data-name="Hoodie">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600" alt="Hoodie">
+                <h3>Premium Hoodie</h3>
+                <p>Rs. 3,000</p>
+                <button class="add-btn">Add To Cart</button>
+            </div>
+
+            <div class="product" data-name="Leather Jacket">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600" alt="Leather Jacket">
+                <h3>Leather Jacket</h3>
+                <p>Rs. 5,000</p>
+                <button class="add-btn">Add To Cart</button>
+            </div>
+
+            <div class="product" data-name="White Shirt">
+                <img src="https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?w=600" alt="White Shirt">
+                <h3>White Shirt</h3>
+                <p>Rs. 2,000</p>
+                <button class="add-btn">Add To Cart</button>
+            </div>
+
+            <div class="product" data-name="Denim Jeans">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600" alt="Denim Jeans">
+                <h3>Denim Jeans</h3>
+                <p>Rs. 3,500</p>
+                <button class="add-btn">Add To Cart</button>
+            </div>
+
+            <div class="product" data-name="Sweatshirt">
+                <img src="https://images.unsplash.com/photo-1578681994506-b8f463449011?w=600" alt="Sweatshirt">
+                <h3>Oversized Sweatshirt</h3>
+                <p>Rs. 2,500</p>
+                <button class="add-btn">Add To Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>ABOUT URBAN</h2>
+        <p>
+            URBAN brings you modern fashion,
+            premium quality and comfortable streetwear.
+            Express your personality with your style.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>CONTACT US</h2>
+        <p>Email: info@urbanstore.com</p>
+        <p>Location: Karachi, Pakistan</p>
+    </section>
+
+    <footer>
+        <p>© 2026 URBAN Clothing Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
